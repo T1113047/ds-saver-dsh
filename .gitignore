@@ -1,0 +1,10 @@
+node_modules/
+*.tgz
+.DS_Store
+.ds-saver/
+.handoff/
+HANDOFF.md
+.env
+.env.*
+*.log
+.npmrc

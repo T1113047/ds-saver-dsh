@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DS Saver DSH",
+    "description": "Tree, RAG, and handoff tools, a local BM25 index, a ctx_console context-cost console, and a token panel showing a memory tree, usage, savings, cache metrics, artifacts, and subagent runs.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DS Saver DSH",
+    "description": "提供 tree/rag/交接工具、本地 BM25 索引、ctx_console 上下文成本控制台，以及展示记忆树、词元用量、节省、缓存、artifact 和子 Agent 调用的词元面板。",
+    "detail": "docs/DETAIL.md"
+  }
+}
